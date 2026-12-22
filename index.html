@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>VIXXON KALEMA - Official Website | Uganda To The World</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial, sans-serif}
+body{background:#050000;color:#fff;overflow-x:hidden}
+a{color:#ffcc00;text-decoration:none}
+header{position:fixed;top:0;left:0;right:0;z-index:99;display:flex;justify-content:space-between;align-items:center;padding:12px 20px;background:rgba(0,0,0,.85);border-bottom:1px solid #ffcc00}
+.logo{font-weight:900;font-size:22px;color:#ffcc00;letter-spacing:1px}
+.logo span{color:#fff;font-size:11px;display:block;letter-spacing:2px}
+nav{display:none;gap:15px}
+nav a{color:#fff;font-size:13px;font-weight:700}
+nav a:hover{color:#ffcc00}
+.book{background:#ffcc00;color:#000;padding:8px 16px;border-radius:20px;font-weight:900;font-size:13px}
+.hero{min-height:100vh;padding:100px 20px 40px;text-align:center;background:radial-gradient(circle at 50% 30%, #4a2400, #000 70%);position:relative}
+.hero h1{font-size:58px;line-height:.9;color:#ffcc00;text-shadow:0 0 20px #ff6600, 3px 3px 0 #7a4a00}
+.hero p.sub{margin:12px 0;letter-spacing:3px;font-size:12px;color:#ffcc99}
+.artist-img{width:260px;height:260px;object-fit:cover;border-radius:50%;border:4px solid #ffcc00;box-shadow:0 0 40px #ff6600;margin:15px auto;display:block}
+.play-btn{width:90px;height:90px;border-radius:50%;background:radial-gradient(circle,#ffcc00,#ff3300);border:none;font-size:38px;cursor:pointer;margin:15px auto;display:block;box-shadow:0 0 30px #ff6600}
+.play-btn:hover{transform:scale(1.05)}
+.counter{background:rgba(255,255,255,.08);border:1px solid #ffcc00;padding:15px;border-radius:15px;max-width:320px;margin:15px auto}
+.counter h2{font-size:32px;color:#ffcc00}
+.platforms{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:20px 0}
+.platforms a{background:#111;border:1px solid #333;padding:8px 12px;border-radius:20px;font-size:12px;color:#fff}
+section{padding:50px 20px;max-width:900px;margin:auto}
+h2{color:#ffcc00;font-size:28px;margin-bottom:15px;text-align:center}
+.song-card{background:#111;border:1px solid #333;border-radius:15px;padding:15px;margin:12px 0;display:flex;gap:15px;align-items:center}
+.song-card img{width:70px;height:70px;border-radius:10px;object-fit:cover}
+.song-card button{background:#ffcc00;border:none;padding:8px 14px;border-radius:20px;font-weight:900;cursor:pointer}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.card{background:#111;padding:15px;border-radius:15px;text-align:center;border:1px solid #333}
+.card img{width:100%;height:140px;object-fit:cover;border-radius:10px}
+input,textarea,select{width:100%;padding:12px;margin:8px 0;border-radius:10px;border:1px solid #333;background:#111;color:#fff}
+.btn{background:#ffcc00;color:#000;border:none;padding:13px;border-radius:25px;font-weight:900;width:100%;cursor:pointer;font-size:16px}
+footer{text-align:center;padding:25px;color:#999;font-size:12px}
+.player{position:fixed;bottom:0;left:0;right:0;background:#111;border-top:2px solid #ffcc00;padding:10px 15px;display:flex;justify-content:space-between;align-items:center;z-index:100}
+@media(min-width:768px){nav{display:flex}.hero h1{font-size:100px}.grid{grid-template-columns:1fr 1fr 1fr}}
+</style>
+</head>
+<body>
+
+<header>
+<div class="logo">VK VIXXON KALEMA<span>UGANDA • EAST AFRICA • THE WORLD</span></div>
+<nav><a href="#home">HOME</a><a href="#music">MUSIC</a><a href="#videos">VIDEOS</a><a href="#gallery">GALLERY</a><a href="#merch">MERCH</a><a href="#about">ABOUT</a><a href="#contact">CONTACT</a></nav>
+<a class="book" href="#contact">BOOK NOW</a>
+</header>
+
+<div class="hero" id="home">
+<h1>VIXXON<br>KALEMA</h1>
+<p class="sub">UGANDAN ARTIST • AFROBEAT • TRAP • DANCEHALL • SOUL • GOSPEL</p>
+<img class="artist-img" src="https://via.placeholder.com/400x400/000000/ffcc00?text=VIXXON+KALEMA" alt="Vixxon Kalema">
+<p><b>LATEST DROP • "NAKULILA" OUT NOW</b></p>
+<button class="play-btn" onclick="playSong()">▶</button>
+<p>PLAY</p>
+<audio id="myAudio" controls style="width:100%;max-width:400px;margin-top:10px">
+<source src="Merry-Christmas-World.mp3" type="audio/mpeg">
+Your browser does not support audio.
+</audio>
+<p style="font-size:12px;color:#aaa;margin-top:5px">Replace Merry-Christmas-World.mp3 with your real MP3 file in same folder</p>
+
+<div class="counter">
+<p>🔴 LIVE FAN COUNTER</p>
+<h2 id="fanCount">1,247</h2>
+<p>FANS AROUND THE WORLD</p>
+<p style="font-size:12px">Kampala • Nairobi • London • Toronto • Dubai</p>
+<p style="color:#00ff88">▲ <span id="weekCount">128</span> this week</p>
+</div>
+
+<div class="platforms">
+<a href="https://mdundo.com" target="_blank">🎵 Mdundo</a>
+<a href="https://audiomack.com" target="_blank">🎧 Audiomack</a>
+<a href="https://bandcamp.com" target="_blank">💿 Bandcamp</a>
+<a href="https://soundcloud.com" target="_blank">☁️ SoundCloud</a>
+<a href="https://youtube.com" target="_blank">▶️ YouTube</a>
+<a href="https://tiktok.com" target="_blank">🎬 TikTok</a>
+<a href="https://instagram.com" target="_blank">📸 Instagram</a>
+<a href="https://facebook.com" target="_blank">👍 Facebook</a>
+<a href="https://wa.me/256000000000" target="_blank">💬 WhatsApp</a>
+</div>
+</div>
+
+<section id="music"><h2>🎵 MUSIC</h2>
+<div class="song-card"><img src="https://via.placeholder.com/200x200/ff0000/ffffff?text=MERRY+CHRISTMAS"><div style="flex:1"><b>Merry Christmas World</b><br><small>Vixxon Kalema • Christmas • 2026</small></div><button onclick="playSong()">PLAY</button></div>
+<div class="song-card"><img src="https://via.placeholder.com/200x200/ffcc00/000000?text=NAKULILA"><div style="flex:1"><b>Nakulila</b><br><small>Vixxon Kalema • Afrobeats • Love</small></div><button onclick="playSong()">PLAY</button></div>
+<div class="song-card"><img src="https://via.placeholder.com/200x200/000000/ffcc00?text=NEW+SINGLE"><div style="flex:1"><b>New Single - Coming This Friday</b><br><small>Vixxon Kalema • Amapiano</small></div><button onclick="alert('Coming Soon This Friday!')">SOON</button></div>
+<p style="text-align:center;margin-top:15px">New Singles Every Friday on Howwe, Mdundo, Audiomack & Bandcamp</p>
+</section>
+
+<section id="videos"><h2>🎬 VIDEOS</h2>
+<div class="grid">
+<div class="card"><img src="https://via.placeholder.com/400x250/111111/ffcc00?text=VIDEO+1"><p>Merry Christmas World - Official Video</p><button class="btn" onclick="alert('Add your YouTube link here')">WATCH</button></div>
+<div class="card"><img src="https://via.placeholder.com/400x250/330000/ffcc00?text=VIDEO+2"><p>Nakulila - Official Video</p><button class="btn" onclick="alert('Add your YouTube link here')">WATCH</button></div>
+</div>
+</section>
+
+<section id="gallery"><h2>📸 GALLERY</h2>
+<div class="grid">
+<div class="card"><img src="https://via.placeholder.com/400x400/ffcc00/000000?text=VIXXON+1"><p>On Stage</p></div>
+<div class="card"><img src="https://via.placeholder.com/400x400/ff3300/ffffff?text=VIXXON+2"><p>Studio Life</p></div>
+<div class="card"><img src="https://via.placeholder.com/400x400/000000/ffcc00?text=VIXXON+3"><p>Bugiri To The World</p></div>
+</div>
+</section>
+
+<section id="merch"><h2>👕 MERCH</h2>
+<div class="grid">
+<div class="card"><img src="https://via.placeholder.com/400x300/111111/ffcc00?text=VK+T-SHIRT"><h3>VK T-Shirt</h3><p>35,000 UGX</p><button class="btn" onclick="orderMerch('VK T-Shirt')">ORDER ON WHATSAPP</button></div>
+<div class="card"><img src="https://via.placeholder.com/400x300/111111/ffcc00?text=VK+HOODIE"><h3>VK Hoodie</h3><p>65,000 UGX</p><button class="btn" onclick="orderMerch('VK Hoodie')">ORDER ON WHATSAPP</button></div>
+<div class="card"><img src="https://via.placeholder.com/400x300/111111/ffcc00?text=VK+CAP"><h3>VK Cap</h3><p>25,000 UGX</p><button class="btn" onclick="orderMerch('VK Cap')">ORDER ON WHATSAPP</button></div>
+</div>
+</section>
+
+<section id="about"><h2>👑 ABOUT VIXXON KALEMA</h2>
+<p style="line-height:1.8;text-align:center">
+<b>Vixxon Kalema, born Kalema Wyclif, is a talented Ugandan singer, producer, beat maker, songwriter and music manager from Bugiri, Uganda.</b><br><br>
+He sings Gospel, Pop, R&B, Rap, Christmas songs, Love songs, Amapiano and Afrobeats. He writes, produces and manages his own songs.<br><br>
+His music is available on SoundCloud, Mdundo, Audiomack, Hearthis.at, Bandcamp, YouTube, WhatsApp, TikTok, Instagram, Facebook and ReverbNation.<br><br>
+Vixxon Kalema is a rising star with a mission to share love, hope and joy through music to Uganda and the whole world.
+</p>
+</section>
+
+<section id="tour"><h2>🎤 TOUR / SHOWS</h2>
+<div class="card"><p><b>BUGIRI - Coming Soon</b><br>School Tour 2027</p><button class="btn" onclick="alert('Book Vixxon for your show below!')">BOOK SHOW</button></div>
+</section>
+
+<section id="contact"><h2>📩 BOOK VIXXON KALEMA / CONTACT</h2>
+<p style="text-align:center">For Shows, Features, Production & Beats</p>
+<form onsubmit="sendBooking(event)">
+<input type="text" id="name" placeholder="Your Name" required>
+<input type="text" id="phone" placeholder="Your WhatsApp Number" required>
+<select id="type"><option>Booking For Show</option><option>Feature / Collabo</option><option>Beat / Production</option><option>Other</option></select>
+<textarea id="msg" placeholder="Your Message..." rows="4"></textarea>
+<button class="btn" type="submit">SEND BOOKING ON WHATSAPP</button>
+</form>
+<p style="text-align:center;margin-top:15px">Email: kalemawycliffe227@gmail.com<br>Location: Bugiri, Uganda</p>
+</section>
+
+<footer>© 2026 VIXXON KALEMA • MADE IN UGANDA • UGANDA TO THE WORLD<br>Follow @VixxonKalema on all platforms</footer>
+
+<div class="player"><b>🎵 NAKULILA - VIXXON KALEMA</b><button style="background:#ffcc00;border:none;padding:8px 15px;border-radius:20px;font-weight:900" onclick="playSong()">▶ PLAY</button></div>
+
+<script>
+let fans = 1247;
+let week = 128;
+function updateFans(){
+fans += Math.floor(Math.random()*2);
+week += 1;
+document.getElementById('fanCount').innerText = fans.toLocaleString();
+document.getElementById('weekCount').innerText = week;
+}
+setInterval(updateFans, 3000);
+function playSong(){
+let a = document.getElementById('myAudio');
+a.play();
+alert('Now Playing: Vixxon Kalema - Put your MP3 file named Merry-Christmas-World.mp3 in same folder to hear real song!');
+}
+function orderMerch(item){
+let msg = encodeURIComponent('Hello Vixxon Kalema, I want to order: ' + item);
+window.open('https://wa.me/256000000000?text='+msg, '_blank');
+}
+function sendBooking(e){
+e.preventDefault();
+let n = document.getElementById('name').value;
+let p = document.getElementById('phone').value;
+let t = document.getElementById('type').value;
+let m = document.getElementById('msg').value;
+let msg = encodeURIComponent('Hello Vixxon Kalema, I am '+n+' ('+p+'). Booking: '+t+'. Message: '+m);
+window.open('https://wa.me/256000000000?text='+msg, '_blank');
+}
+</script>
+</body>
+</html>
